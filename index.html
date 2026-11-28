@@ -10,6 +10,7 @@
       <header>
            <nav>
             <div class="logo">
+                <button class="menu-toggle" id="menu-toggle">≡</button>
                 <span class="big">BIG</span>
                  <span class="bite">BITE</span>
             </div>
@@ -114,5 +115,38 @@
         <p>© 2026 BIG BITE. All Rights Reserved.</p>
     </div>
 </footer>
+<script>
+    const cards = document.querySelectorAll(".category-card");
+    const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+                observer.unobserve(entry.target);
+            }
+        });
+    });
+    cards.forEach(function(card) {
+        observer.observe(card);
+    });
+</script>
+<script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const nav = document.querySelector("nav");
+    menuToggle.addEventListener("click", function() {
+        nav.classList.toggle("menu-open");
+        if (nav.classList.contains("menu-open")) {
+            menuToggle.textContent = "✕";
+        } else {
+            menuToggle.textContent = "☰";
+        }
+    });
+    const navLinks = document.querySelectorAll("nav ul a");
+    navLinks.forEach(function(link) {
+        link.addEventListener("click", function() {
+            nav.classList.remove("menu-open");
+            menuToggle.textContent = "☰";
+        });
+    });
+</script>
    </body>
 </html>
