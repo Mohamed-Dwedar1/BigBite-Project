@@ -69,3 +69,35 @@ nav ul li a:hover span {color: #E94B32;}
 .footer-bottom {text-align: center;border-top: 1px solid #555;padding-top: 20px;font-size: 14px;}
 .footer-bottom a {color: #FFAD32;text-decoration: none;}
 .footer-bottom a:hover {color: #E94B32;}
+@media (max-width: 992px) {header {padding: 20px 25px;} nav {flex-wrap: wrap;gap: 20px;} nav ul {gap: 15px;}
+    .nav-buttons {gap: 10px;}
+    .hero h1 {font-size: 36px;}
+    .category-container {flex-wrap: wrap;}
+    .features-container {flex-wrap: wrap;}
+    .feature-card:nth-child(1),
+    .feature-card:nth-child(2),
+    .feature-card:nth-child(3) {transform: translateY(0);}}
+@media (max-width: 600px) { header {padding: 20px;} nav {flex-direction: column;gap: 20px;} nav ul {flex-wrap: wrap;justify-content: center;gap: 15px;}
+    .nav-buttons {justify-content: center;}
+    .hero {min-height: 500px;padding: 40px 20px;}
+    .hero h1 {font-size: 32px;}
+    .hero h2 {font-size: 23px;}
+    .hero p {font-size: 16px;}
+    .hero-buttons {flex-wrap: wrap;}
+    .offers,
+    .categories,
+    .features,
+    .about {padding: 40px 20px;}
+    .offer-content {padding: 30px 20px;}
+    .offer-content h2 {font-size: 26px;}
+    .offer-content p {font-size: 16px;}
+    .category-card {width: 100%;padding: 25px;}
+    .features-container {flex-direction: column;align-items: center;gap: 25px;}
+    .feature-card {width: 100%;max-width: 350px;}
+    .about-content {padding: 25px 20px;}
+    .about h2 {font-size: 27px;}
+    .about p {font-size: 16px;}
+    .footer {padding: 40px 20px 20px;}
+    .footer-container {flex-direction: column;gap: 30px;}
+    .footer-about {max-width: 100%;}
+    .footer-bottom {font-size: 12px;}}
