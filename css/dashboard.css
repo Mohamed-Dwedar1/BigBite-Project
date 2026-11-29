@@ -1,0 +1,292 @@
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF8EF;
+    color: #35443A;
+    min-height: 100vh;
+   
+}
+
+.hero{
+    
+    padding: 40px 50px;
+    background-color: #FFFFFF;
+    margin: 30px auto;
+    width: 90%;
+    border-radius: 15px;
+   
+}
+.hero-text h1{
+    font-size: 32px;
+    color: #35443A;
+    margin-bottom: 12px;
+}
+.hero-text p{
+font-size: 16px;
+color: #8b8176;
+
+}
+table{
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden ;
+}
+
+th{
+    background-color: #F28C28;
+    color: white;
+    padding: 16px;
+    text-align:left;
+}
+
+td{
+    padding: 14px 16px ;
+    border-bottom: 1px solid #EEE5D9;
+    transition: background-color 0.3s; 
+}
+
+tbody tr:hover td {
+    background-color: #FCE5CC;
+}
+
+#add-meal{
+    width: 90%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+}
+
+#add-meal h2 {
+    font-size: 24px;
+    color: #35443A;
+    margin-bottom: 10px;
+}
+
+#add-meal input{
+    min-width: 180px;
+    padding: 12px 15px;
+    border: 1px solid #E5D8C8;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#add-meal input:focus{
+    border-color: #F28C28;
+}
+
+#add-btn {
+    padding: 12px 25px;
+    background-color: #F28C28;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#add-btn:hover{
+background-color: #D96F13;
+}
+
+#back-to-top{
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background-color: #F28C28;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+}
+
+@media (max-width: 600px){
+    .hero{
+        padding: 25px;
+    }
+    .hero-text h1{
+        font-size: 24px;
+    }
+    table{
+        font-size: 12px;
+    }
+    #add-meal input{
+        width: 100%;
+    }
+}
+#loading-screen{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #FFF8EF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    font-size: 30px;
+    font-weight: bold;
+    color: #F28C28;
+    flex-direction: row-reverse;
+    gap: 15px;
+}
+.spinner{
+     width: 40px;
+    height: 40px;
+    border: 4px solid #EEE5D9;
+    border-right-color: #F28C28;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+
+}
+@keyframes spin{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+#scroll-progress{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 5px;
+    background-color: #F28C28;
+    z-index: 3000;
+} 
+
+.table-container{
+    width: 90%;
+    margin: 30px auto;
+    overflow-x: auto;
+}
+#theme-toggle{
+    display: block;
+    margin: 0 auto 20px;
+    padding: 10px 20px;
+    background-color: #4a4a4a;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+#theme-toggle:hover {
+    background-color: #333333;
+}
+
+tbody tr:nth-child(even) td {
+
+    background-color: #FFF3E3;
+}
+tbody tr:nth-child(odd) td {
+
+    background-color: #FFFFFF;
+}
+
+/* Dark Mode */
+
+body.dark-mode {
+    background-color: #242424;
+    color: #F5F5F5;
+}
+
+body.dark-mode .hero,
+body.dark-mode #add-meal,
+body.dark-mode table {
+    background-color: #333333;
+    color: #F5F5F5;
+}
+
+body.dark-mode .hero-text h1,
+body.dark-mode #add-meal h2 {
+    color: #FFFFFF;
+}
+
+body.dark-mode .hero-text p {
+    color: #C5C5C5;
+}
+
+body.dark-mode th {
+    background-color: #F28C28;
+    color: #FFFFFF;
+}
+
+body.dark-mode td {
+    color: #F5F5F5;
+    border-bottom-color: #494949;
+}
+body.dark-mode #add-meal input {
+    background-color: #242424;
+    color: #FFFFFF;
+    border-color: #555555;
+}
+
+body.dark-mode #add-meal input::placeholder {
+    color: #AAAAAA;
+}
+
+body.dark-mode #loading-screen {
+    background-color: #242424;
+    color: #F28C28;
+}
+
+td button {
+    background-color: #F28C28;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+td button:hover {
+    background-color: #D96F13;
+    transform: scale(1.05);
+}
+
+body.dark-mode #theme-toggle {
+    background-color: #FFFFFF;
+    color: #35443A;
+}
+
+body.dark-mode #theme-toggle:hover {
+    background-color: #EEE5D9;
+}
+
+body.dark-mode tbody tr:nth-child(even) td {
+    background-color: #3D3D3D;
+}
+body.dark-mode tbody tr:nth-child(odd) td {
+    background-color: #333333;
+}
+body.dark-mode tbody tr:hover td {
+    background-color: #505050;
+}
