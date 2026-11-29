@@ -4,7 +4,6 @@ async function getMeals() {
 try {
         const response = await fetch(API_URL); //يستنى الرد من السيرفر و يبعته
         const data = await response.json(); // يحول الداتا اللي هتجيلي دي من جيسون ل جافا سكريبت اقدر اتعامل بيها
-
         console.log(data); //علشان يطبعلي الداتا اللي هتيجي من السيرفر
         displayMeals(data);
     
@@ -18,7 +17,7 @@ function displayMeals(meals) { // الفنكشن دي بتستلم الاراي 
     tableBody.innerHTML = ""; //علشان تفضي قيمة الجدول قبل ما تروح تملاه تاني     
     //و دي بتروح لل HTML و تقوم تمسك ال tbody عن طريق الاي دي بتاعها 
     meals.forEach(function (meal) { // بنلف على المتغير meal في الاراي عشان بيكون شايل وجبة وجبة 
-    tableBody.innerHTML += `<tr> <td>${meal.name}</td> <td>${meal.restaurant}</td> <td>${meal.price}</td> <td>${meal.category}</td> <td><button onclick="deleteMeal('${meal.id}')"> Delete </button> </td> </tr>`;   
+    tableBody.innerHTML += `<tr> <td>${meal.name}</td> <td>${meal.restaurant}</td> <td>${meal.price}</td> <td>${meal.category}</td> <td><button onclick="deleteMeal('${meal.id}')"> Delete </button> <button onclick="editMeal('${meal.id}')"> Edit </button> </td> </tr>`;   
     });
 } 
 // لازم تكون الفنكشن نوعها async عشان تستنى الرد من اليوزر للتأكيد ب await
@@ -56,7 +55,7 @@ async function addMeal() {
     try {
         await fetch(API_URL , {
             method: "POST",
-            headers: {"Content-Type": "application/json"} ,
+            headers: {"Content-type": "application/json"} ,
             body: JSON.stringify(newMeal) //بتحول ال Object اللي جاي من ال API ل جيسون علشان اعرف ابعته للسيرفر
         }
         )
@@ -73,15 +72,50 @@ async function addMeal() {
     }
         
     }
-    document.getElementById("add-btn").addEventListener("click" , addMeal); //بيستدعي الفنكشن بتاعت الاضافة اول ما الزرار Addbtn يتضغط
+    Add_btn.onclick= addMeal; //بيستدعي الفنكشن بتاعت الاضافة اول ما الزرار Addbtn يتضغط
+
+    async function editMeal(id) {
+        try{
+            const response = await fetch(`${API_URL}/${id}`)
+            const data = await response.json();
+              document.getElementById("meal-name").value = data.name; //بعد ما ساويناها بالداتا عملنا دوت اسم العنصر ده في ال اي بي اي عشان لو معملتهاش يطبع object 
+            document.getElementById("meal-price").value = data.price;
+         document.getElementById("meal-category").value = data.category;
+           document.getElementById("meal-restaurant").value = data.restaurant;
+           document.getElementById("add-btn").textContent = "EDIT" //علشان شكل الزرار يتغير يتحول ل ابديت
+           document.getElementById("add-btn").onclick = () => updateMeal(id); //القوس الفاضي ده معناه انه اول ما اضغط الكليك تروح تنده على دالة التحديث دي لو نسيت القوس ده هتتنفذ اصلا من قبل اي حاجة
+        } catch (error) {
+            console.error("Something Went Wrong : " , error)
+        }
+    }
+
+async function updateMeal(id) {
+    try {
+        const data = {
+          name : document.getElementById("meal-name").value ,
+          price : document.getElementById("meal-price").value ,
+        category : document.getElementById("meal-category").value ,
+        restaurant : document.getElementById("meal-restaurant").value
+        }
+        const response = await fetch(`${API_URL}/${id}` , {
+            method: "PUT" ,
+            headers : {"Content-type" : "application/json"} ,
+            body : JSON.stringify(data)
+        }
+        )
+          document.getElementById("add-btn").textContent = "ADD"; //بعد ما يخلص التحديث الزرار يرجع تاني ل ADD 
+            document.getElementById("add-btn").onclick = addMeal; 
+        document.getElementById("meal-name").value = "";
+            document.getElementById("meal-price").value = ""; 
+         document.getElementById("meal-category").value = "";
+           document.getElementById("meal-restaurant").value = "";
+           //بعد ما خلصنا الفيتش بنروح نصفر بقى المستطيل بتاع الانبوت و يرجع فاضي بقى و الزرار كمان بتاع الاضافة يرجع بدل update 
+            getMeals();
+    }catch (error) {
+        console.error("Something Went Wrong :" , error);
+    }
+}
+
+
 
 getMeals();
-
-
-
-
-
-
-
-
-
