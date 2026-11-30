@@ -1,12 +1,7 @@
 * {margin: 0;padding: 0;box-sizing: border-box;}
 body {font-family: Arial, sans-serif;background-color: #FFF5DF;color: #171717;}
-<<<<<<< HEAD
-html {scroll-behavior: smooth; scroll-padding-top: 84px;} //بادنج توب دي عشان متغطيش على الكلام لما يروح يسكرول عشان يروحلها
-header {background-color: #171717;padding: 20px 50px; position: sticky; top: 0; z-index: 350;}
-=======
 html {scroll-behavior: smooth;}
 header {background-color: #171717;padding: 20px 50px;}
->>>>>>> 6251f2c6406e5f436abc23798bff0d61a7153dc8
 nav {display: flex;justify-content: space-between;align-items: center;}
 .logo {display: flex;gap: 8px;font-size: 28px;font-weight: bold;}
 .logo .big {color: #FFF5DF;}
