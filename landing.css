@@ -1,6 +1,7 @@
 * {margin: 0;padding: 0;box-sizing: border-box;}
 body {font-family: Arial, sans-serif;background-color: #FFF5DF;color: #171717;}
-header {background-color: #171717;padding: 20px 50px;}
+html {scroll-behavior: smooth; scroll-padding-top: 84px;} //بادنج توب دي عشان متغطيش على الكلام لما يروح يسكرول عشان يروحلها
+header {background-color: #171717;padding: 20px 50px; position: sticky; top: 0; z-index: 350;}
 nav {display: flex;justify-content: space-between;align-items: center;}
 .logo {display: flex;gap: 8px;font-size: 28px;font-weight: bold;}
 .logo .big {color: #FFF5DF;}
@@ -62,6 +63,8 @@ nav ul li a:hover span {color: #E94B32;}
 .footer-about p {font-size: 16px;line-height: 1.6;margin-top: 20px;}
 .footer-links,
 .footer-contact {display: flex;flex-direction: column;gap: 12px;}
+.email a {text-decoration: none; color: orangered; text-shadow: 0 0 12px rgba(220, 67, 20, 0.876);box-shadow: rgba(220, 20, 60, 0.676); cursor: pointer; font-weight: bold; }
+.email a:hover {display: inline-block; transform:translateY(-5px); transition: 0.3s ease;}
 .footer h3 {color: #FFAD32;font-size: 20px;margin-bottom: 10px;}
 .footer-links a {color: #FFF5DF;text-decoration: none;transition: 0.3s;}
 .footer-links a:hover {color: #E94B32;}
@@ -69,6 +72,8 @@ nav ul li a:hover span {color: #E94B32;}
 .footer-bottom {text-align: center;border-top: 1px solid #555;padding-top: 20px;font-size: 14px;}
 .footer-bottom a {color: #FFAD32;text-decoration: none;}
 .footer-bottom a:hover {color: #E94B32;}
+.back {position: fixed; bottom: 25px; right: 25px; z-index: 1000; width: 50px; height: 40px; border: none; border-radius: 69px; font-size: 25px; background-color: orangered; color: white; cursor: pointer;}
+.back:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22); transition: transform 0.25s;}
 @media (max-width: 992px) {header {padding: 20px 25px;} nav {flex-wrap: wrap;gap: 20px;} nav ul {gap: 15px;}
     .nav-buttons {gap: 10px;}
     .hero h1 {font-size: 36px;}
