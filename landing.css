@@ -1,5 +1,6 @@
 * {margin: 0;padding: 0;box-sizing: border-box;}
 body {font-family: Arial, sans-serif;background-color: #FFF5DF;color: #171717;}
+html {scroll-behavior: smooth;}
 header {background-color: #171717;padding: 20px 50px;}
 nav {display: flex;justify-content: space-between;align-items: center;}
 .logo {display: flex;gap: 8px;font-size: 28px;font-weight: bold;}
