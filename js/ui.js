@@ -47,3 +47,10 @@ themeToggle.addEventListener("click",function(){
         themeToggle.textContent ="Dark Mode";
     }
 });
+
+//علشان نشغل ال سيرفيس ووركر
+if("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js");
+    });
+}
