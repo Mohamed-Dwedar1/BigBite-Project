@@ -1,0 +1,30 @@
+{
+    "name": "BIG BITE - Good Food for You & Me" ,
+    "short_name": "BIG BITE" , 
+    "theme_color" : "#FF4500" ,
+    "background_color" : "#a13a18" ,
+    "display" : "standalone" ,
+    "scope" : "./" , 
+    "start_url" : "./" ,
+    "description" : "Craving For Mouthwatering , Delicious Meals ? Install Our PWA Now !" ,
+    "icons" : [
+        {
+            "src" : "icon512.png" ,
+            "sizes" : "512x512" ,
+            "type" : "image/png"
+        },
+        {
+          "src" : "icon192.png" ,
+            "sizes" : "192x192" ,
+            "type" : "image/png"
+        }
+    ]
+}
+
+
+
+
+
+
+
+
