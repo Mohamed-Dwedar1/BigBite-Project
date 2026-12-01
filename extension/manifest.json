@@ -1,0 +1,26 @@
+{
+"name": "Big Bite AR/EN translation ",
+"description": "This Extension was built to Translate Our Big Bite Website Pages From Arabic to English and vice versa",
+"version": "1.0",
+"manifest_version": 3,
+"author": "Try Catchers Team",
+"icons": {
+"192": "icon192.png"
+},
+"action": {
+"default_popup": "popup.html",
+"default_icon": "icon192.png"
+},
+    "content_scripts": [
+        {
+            "js": ["content.js"],
+            "matches": [
+                "https://mohamed-dwedar1.github.io/BigBite-Project/*",
+                "https://mohamed-dwedar1.github.io/BigBite-Project/dashboard.html" ,
+                "https://mohamed-dwedar1.github.io/BigBite-Project/oriental-restaurants.html" ,
+                "https://mohamed-dwedar1.github.io/BigBite-Project/western-restaurants.html"
+            ]
+        }
+    ],
+    "permissions": ["activeTab"]  
+}

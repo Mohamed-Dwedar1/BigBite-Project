@@ -1,0 +1,63 @@
+ body{
+    width: 280px;
+    font-family: Arial;
+ }
+ #Language-buttons{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+ }
+ button{
+    padding: 4px 12px;
+    font-size: 12px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+ }
+ button:hover{
+    background-color: orange;
+    color:aliceblue;
+    border-color:black;
+ }
+#logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin: 10px 0 0 ;
+}
+
+#english , #arabic {
+    width: 35px;
+    height: 35px;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+#english{background-color:orange;}
+#arabic{background-color:red;}
+#burger{
+    height: 150px;
+    width: 80px;
+    border-radius: 50%;
+   object-fit: cover;
+}
+#title-box {
+    padding: 12px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    margin: 0 auto 10px;
+    border: 1px solid #eee;
+}
+
+#title-box h3 {
+    margin: 0;
+    font-size: 22px;
+    color: #1e1b4b;
+}
