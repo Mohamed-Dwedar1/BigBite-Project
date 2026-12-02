@@ -11,6 +11,7 @@ nav ul {display: flex;list-style: none;gap: 30px;}
 nav ul li a {color: #FFF5DF;text-decoration: none;font-size: 16px;}
 .nav-buttons {display: flex;gap: 15px;}
 .nav-buttons a {text-decoration: none;color: #FFF5DF;padding: 10px 18px;border-radius: 8px;transition: transform 0.3s;}
+.nav-buttons a:nth-child(2),
 .nav-buttons a:last-child {background-color: #E94B32;}
 nav ul li a,
 .nav-buttons a {display: flex;align-items: center;gap: 8px;}
