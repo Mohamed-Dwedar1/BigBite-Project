@@ -1,0 +1,79 @@
+* {margin: 0;padding: 0;box-sizing: border-box;}
+body {font-family: Arial, sans-serif;background-color: #FFF5DF;color: #171717;}
+html {scroll-behavior: smooth;scrollbar-color: #E94B32 #171717;scrollbar-width: thin;}
+header {background-color: #171717;padding: 20px 50px;position: sticky;z-index: 300;top: 0;}
+nav {display: flex;justify-content: space-between;align-items: center;}
+.logo {display: flex;gap: 8px;font-size: 28px;font-weight: bold;}
+.logo .big {color: #FFF5DF;}
+.logo .bite {color: #E94B32;position: relative;}
+.logo .bite::after {content: "";position: absolute;width: 12px;height: 12px;background-color: #171717;border-radius: 50%;top: 0;right: 0;}
+nav ul {display: flex;list-style: none;gap: 30px;}
+nav ul li a {color: #FFF5DF;text-decoration: none;font-size: 16px;}
+.nav-buttons {display: flex;gap: 15px;}
+.nav-buttons a {text-decoration: none;color: #FFF5DF;padding: 10px 18px;border-radius: 8px;transition: transform 0.3s;}
+.nav-buttons a:last-child {background-color: #E94B32;}
+nav ul li a,
+.nav-buttons a {display: flex;align-items: center;gap: 8px;}
+nav ul li a span,
+.nav-buttons a span {font-size: 18px;}
+nav ul li a:hover {color: #FFAD32;transition: 0.3s;}
+nav ul li a:hover span {color: #E94B32;}
+.nav-buttons a:hover {transform: scale(1.08);}
+.restaurants-hero {background: linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)), url("oriental food.jpg");background-size: cover;background-position: center;text-align: center;padding: 90px 20px;color: #FFF5DF;}
+.restaurants-hero h1 {font-size: 40px;color: #FFAD32;margin-bottom: 15px;}
+.restaurants-hero p {font-size: 18px;line-height: 1.6;}
+.restaurants-section {padding: 60px 50px;text-align: center;}
+.restaurants-section h2 {font-size: 32px;margin-bottom: 40px;color: #171717;}
+.restaurants-container {display: flex;justify-content: center;flex-wrap: wrap;gap: 30px;}
+.restaurant-card {width: 260px;background-color: white;border: 2px solid #FFAD32;border-radius: 15px;overflow: hidden;box-shadow: 0 8px 20px rgba(0,0,0,0.2);transition: transform 0.3s;}
+.restaurant-card:hover {transform: translateY(-10px);}
+.restaurant-card img {width: 100%;height: 180px;object-fit: cover;}
+.restaurant-info {padding: 20px;}
+.restaurant-info h3 {color: #E94B32;font-size: 21px;margin-bottom: 12px;}
+.restaurant-info p {font-size: 15px;line-height: 1.6;margin-bottom: 20px;}
+.restaurant-info a {display: inline-block;background-color: #E94B32;color: #FFF5DF;text-decoration: none;padding: 10px 18px;border-radius: 8px;transition: 0.3s;}
+.restaurant-info a:hover {background-color: #FFAD32;color: #171717;}
+.footer {background-color: #171717;padding: 50px 50px 20px;color: #FFF5DF;}
+.footer-container {display: flex;justify-content: space-between;gap: 40px;margin-bottom: 40px;}
+.footer-about {max-width: 300px;}
+.footer-about p {font-size: 16px;line-height: 1.6;margin-top: 20px;}
+.footer-links,
+.footer-contact {display: flex;flex-direction: column;gap: 12px;}
+.footer h3 {color: #FFAD32;font-size: 20px;margin-bottom: 10px;}
+.footer-links a {color: #FFF5DF;text-decoration: none;transition: 0.3s;}
+.footer-links a:hover {color: #E94B32;}
+.footer-contact p {font-size: 15px;line-height: 1.6;}
+.email a {text-decoration: none;color: orangered;font-weight: bold;}
+.email a:hover {display: inline-block;transform: translateY(-5px);transition: 0.3s ease;}
+.footer-bottom {text-align: center;border-top: 1px solid #555;padding-top: 20px;font-size: 14px;}
+::-webkit-scrollbar {width: 10px;}
+::-webkit-scrollbar-track {background-color: #171717;}
+::-webkit-scrollbar-thumb {background-color: #E94B32;border-radius: 10px;border: 2px solid #171717;}
+::-webkit-scrollbar-thumb:hover {background-color: #FFAD32;}
+.menu-toggle {display: none;background-color: #E94B32;color: #FFF5DF;border: none;padding: 8px 15px;font-size: 25px;border-radius: 8px;cursor: pointer;}
+@media (max-width: 992px) {
+    header {padding: 20px 25px;}
+    nav {flex-wrap: wrap;gap: 20px;}
+    nav ul {gap: 15px;}
+    .nav-buttons {gap: 10px;}
+    .restaurants-container {gap: 20px;}
+}
+@media (max-width: 600px) {
+    header {padding: 20px;}
+    nav {flex-direction: column;gap: 20px;}
+    .menu-toggle {display: block;}
+    nav ul,
+    .nav-buttons {display: none;flex-direction: column;align-items: center;}
+    nav.menu-open ul,
+    nav.menu-open .nav-buttons {display: flex;}
+    .restaurants-hero {padding: 70px 20px;}
+    .restaurants-hero h1 {font-size: 30px;}
+    .restaurants-hero p {font-size: 16px;}
+    .restaurants-section {padding: 40px 20px;}
+    .restaurants-section h2 {font-size: 26px;}
+    .restaurant-card {width: 100%;max-width: 350px;}
+    .footer {padding: 40px 20px 20px;}
+    .footer-container {flex-direction: column;gap: 30px;}
+    .footer-about {max-width: 100%;}
+}
+.western-hero {background: linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)), url("western food.jpg");background-size: cover;background-position: center;}

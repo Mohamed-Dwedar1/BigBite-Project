@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Western Restaurants - BIG BITE</title>
+    <link rel="stylesheet" href="restaurants.css">
+    <meta name="theme-color" content="#171717">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <button class="menu-toggle" id="menu-toggle">☰</button>
+                <span class="big">BIG</span>
+                <span class="bite">BITE</span>
+            </div>
+            <ul>
+                <li><a href="index.html"><span>🏠</span>Home</a></li>
+                <li><a href="index.html#menu"><span>🍽️</span>Categories</a></li>
+                <li><a href="index.html#about"><span>ℹ️</span>About Us</a></li>
+                <li><a href="#contact"><span>📞</span>Contact</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="#"><span>🔑</span>Login</a>
+                <a href="#"><span>🛒</span>Order Now</a>
+            </div>
+        </nav>
+    </header>
+    <section class="restaurants-hero western-hero">
+        <h1>Western Restaurants</h1>
+        <p>Discover delicious western food and enjoy every bite!</p>
+    </section>
+    <section class="restaurants-section" id="restaurants">
+        <h2>Explore Our Western Restaurants</h2>
+        <div class="restaurants-container">
+            <div class="restaurant-card">
+                <img src="western1.jpg" alt="Burger Restaurant">
+                <div class="restaurant-info">
+                    <h3>Burger House</h3>
+                    <p>Enjoy delicious burgers with fresh ingredients and special sauces.</p>
+                    <a href="restaurant-menu.html?name=Burger%20House">View Restaurant</a>
+                </div>
+            </div>
+            <div class="restaurant-card">
+                <img src="western2.jpg" alt="Pizza Restaurant">
+                <div class="restaurant-info">
+                    <h3>Pizza Corner</h3>
+                    <p>Discover a variety of delicious pizzas with different toppings.</p>
+                    <a href="restaurant-menu.html?name=Pizza%20Corner">View Restaurant</a>
+                </div>
+            </div>
+            <div class="restaurant-card">
+                <img src="western3.jpg" alt="Pasta Restaurant">
+                <div class="restaurant-info">
+                    <h3>Pasta House</h3>
+                    <p>Enjoy tasty pasta dishes prepared with rich and creamy sauces.</p>
+                    <a href="restaurant-menu.html?name=Pasta%20House">View Restaurant</a>
+                </div>
+            </div>
+            <div class="restaurant-card">
+                <img src="western4.jpg" alt="Fried Chicken Restaurant">
+                <div class="restaurant-info">
+                    <h3>Chicken Station</h3>
+                    <p>Try crispy chicken meals served with delicious sides.</p>
+                    <a href="restaurant-menu.html?name=Chicken%20Station">View Restaurant</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-about">
+                <div class="logo">
+                    <span class="big">BIG</span>
+                    <span class="bite">BITE</span>
+                </div>
+                <p>Bringing oriental and western restaurants together in one place.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="index.html#menu">Categories</a>
+                <a href="index.html#about">About Us</a>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>Have questions? We'd love to hear from you!</p>
+                <p class="email">Email: <a href="mailto:trycatchers60@gmail.com">Feel Free To Email Us Here!</a></p>
+                <p>Made with love by Try Catchers.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 BIG BITE. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script>
+        const menuToggle = document.getElementById("menu-toggle");
+        const nav = document.querySelector("nav");
+        menuToggle.addEventListener("click", function() {
+            nav.classList.toggle("menu-open");
+            if (nav.classList.contains("menu-open")) {
+                menuToggle.textContent = "✕";
+            } else {
+                menuToggle.textContent = "☰";
+            }
+        });
+        const navLinks = document.querySelectorAll("nav ul a");
+        navLinks.forEach(function(link) {
+            link.addEventListener("click", function() {
+                nav.classList.remove("menu-open");
+                menuToggle.textContent = "☰";
+            });
+        });
+    </script>
+</body>
+</html>
