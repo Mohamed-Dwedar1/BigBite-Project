@@ -1,4 +1,4 @@
-let API_URL = "https://6b087eb358419b87a439a397/mockapi.io/meals";
+let API_URL = "https://6b087eb358419b87a439a397.mockapi.io/meals";
 const restaurant = new URLSearchParams(window.location.search).get("name");
 document.getElementById("restaurant-name").textContent = restaurant;
 async function getMeals() {
