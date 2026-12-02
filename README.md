@@ -84,4 +84,4 @@ The PowerPoint presentation is included in the project files.
 
 ---
 
-Made by the BigBite Team 🍔
+Made by the TRY CATCHERS Team 🍔
