@@ -53,10 +53,6 @@ td{
     transition: background-color 0.3s; 
 }
 
-tbody tr:hover td {
-    background-color: #FCE5CC;
-}
-
 #add-meal{
     width: 90%;
     margin: 30px auto;
@@ -208,7 +204,9 @@ tbody tr:nth-child(odd) td {
 
     background-color: #FFFFFF;
 }
-
+tbody tr:hover td {
+    background-color: #FCE5CC;
+}
 /* Dark Mode */
 
 body.dark-mode {
